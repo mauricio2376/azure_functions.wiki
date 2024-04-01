@@ -1,0 +1,1 @@
+Test Azure Functions with TIMESTAMP
